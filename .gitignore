@@ -1,0 +1,17 @@
+*.jks
+*.keystore
+*.p12
+*.key
+*.pem
+key.properties
+local.properties
+.env
+.env.*
+*.dat
+*.db
+*.sqlite*
+*.apk
+*.aab
+lib/
+android/
+assets/
